@@ -1,0 +1,6 @@
+{
+  "name": "NetSentinel Lab",
+  "description": "Interactive network topology simulator, Cisco IOS and firewall CLI workbench, and SOC security monitoring console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
